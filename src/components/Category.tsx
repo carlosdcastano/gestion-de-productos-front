@@ -1,12 +1,12 @@
 import { useEffect, useState } from 'react';
 import {
-  type Category,
   getAllCategories,
   createCategory,
   updateCategory,
   deleteCategory,
 } from '../services/categoryServiceAxios';
 import './CategoryPage.css';
+import type { Category, CreateCategoryPayload, UpdateCategoryPayload } from '../types/category';
 
 // Paleta cíclica para el borde izquierdo de cada ficha
 const HUES = ['#3d7068', '#c9922f', '#7a5fa8', '#3d6ea8', '#a85f6f'];
